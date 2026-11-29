@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Organic Paddy Rice">
+  <defs>
+    <linearGradient id="bgR" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f9fbe7"/>
+      <stop offset="100%" stop-color="#e8f5e9"/>
+    </linearGradient>
+    <linearGradient id="sack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d7ccc8"/>
+      <stop offset="100%" stop-color="#a1887f"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bgR)"/>
+  <ellipse cx="400" cy="495" rx="240" ry="38" fill="#5d4037" opacity="0.18"/>
+  <path d="M230 245 C195 340, 195 455, 255 485 L545 485 C605 455, 605 340, 570 245 Z" fill="url(#sack)"/>
+  <ellipse cx="400" cy="245" rx="170" ry="52" fill="#8d6e63"/>
+  <ellipse cx="400" cy="238" rx="148" ry="42" fill="#fffdf7"/>
+  <g fill="#f5f5dc" stroke="#e0dcc5" stroke-width="1.5">
+    <ellipse cx="330" cy="235" rx="12" ry="6" transform="rotate(-20 330 235)"/>
+    <ellipse cx="370" cy="222" rx="12" ry="6" transform="rotate(15 370 222)"/>
+    <ellipse cx="415" cy="232" rx="12" ry="6" transform="rotate(-10 415 232)"/>
+    <ellipse cx="458" cy="240" rx="12" ry="6" transform="rotate(22 458 240)"/>
+    <ellipse cx="350" cy="252" rx="12" ry="6" transform="rotate(10 350 252)"/>
+    <ellipse cx="400" cy="255" rx="12" ry="6" transform="rotate(-18 400 255)"/>
+    <ellipse cx="445" cy="256" rx="12" ry="6" transform="rotate(8 445 256)"/>
+  </g>
+  <g stroke="#d4a017" stroke-width="5" stroke-linecap="round" fill="none">
+    <path d="M180 470 C190 340, 225 220, 275 135"/>
+    <path d="M620 470 C610 340, 575 220, 525 135"/>
+  </g>
+  <g fill="#e6b800">
+    <ellipse cx="268" cy="148" rx="14" ry="7" transform="rotate(-35 268 148)"/>
+    <ellipse cx="248" cy="175" rx="14" ry="7" transform="rotate(-35 248 175)"/>
+    <ellipse cx="230" cy="205" rx="14" ry="7" transform="rotate(-35 230 205)"/>
+    <ellipse cx="532" cy="148" rx="14" ry="7" transform="rotate(35 532 148)"/>
+    <ellipse cx="552" cy="175" rx="14" ry="7" transform="rotate(35 552 175)"/>
+    <ellipse cx="570" cy="205" rx="14" ry="7" transform="rotate(35 570 205)"/>
+  </g>
+</svg>

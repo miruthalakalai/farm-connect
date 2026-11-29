@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Fresh Hill Bananas">
+  <defs>
+    <linearGradient id="bgB" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e8f5e9"/>
+      <stop offset="100%" stop-color="#f1f8e9"/>
+    </linearGradient>
+    <linearGradient id="ban" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe082"/>
+      <stop offset="65%" stop-color="#fdd835"/>
+      <stop offset="100%" stop-color="#9ccc65"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bgB)"/>
+  <ellipse cx="400" cy="480" rx="230" ry="34" fill="#33691e" opacity="0.16"/>
+  <path d="M350 155 L420 150 L435 190 L340 195 Z" fill="#689f38"/>
+  <path d="M345 185 C245 240, 200 350, 265 445 C290 472, 320 462, 315 435 C270 355, 295 270, 375 215 Z" fill="url(#ban)" stroke="#f9a825" stroke-width="3"/>
+  <path d="M375 185 C295 250, 265 365, 330 455 C355 480, 385 468, 378 440 C335 365, 355 275, 415 210 Z" fill="url(#ban)" stroke="#f9a825" stroke-width="3"/>
+  <path d="M405 185 C355 260, 340 375, 405 458 C430 480, 460 468, 452 438 C408 365, 415 275, 445 208 Z" fill="url(#ban)" stroke="#f9a825" stroke-width="3"/>
+  <path d="M430 185 C425 260, 430 365, 490 442 C515 465, 545 450, 535 420 C485 350, 475 268, 465 198 Z" fill="url(#ban)" stroke="#f9a825" stroke-width="3"/>
+  <path d="M130 430 C230 370, 560 370, 670 430 C540 475, 260 475, 130 430 Z" fill="#2e7d32" opacity="0.18"/>
+</svg>

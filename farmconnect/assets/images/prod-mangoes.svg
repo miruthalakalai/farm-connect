@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Fresh Golden Mangoes">
+  <defs>
+    <linearGradient id="bgM" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f1f8e9"/>
+      <stop offset="100%" stop-color="#dcedc8"/>
+    </linearGradient>
+    <linearGradient id="mango1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffca28"/>
+      <stop offset="55%" stop-color="#ffa726"/>
+      <stop offset="100%" stop-color="#ef6c00"/>
+    </linearGradient>
+    <linearGradient id="mango2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffd54f"/>
+      <stop offset="70%" stop-color="#fb8c00"/>
+      <stop offset="100%" stop-color="#e65100"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bgM)"/>
+  <ellipse cx="400" cy="485" rx="260" ry="42" fill="#8d6e63" opacity="0.22"/>
+  <path d="M165 360 C175 465, 625 465, 635 360 Z" fill="#a1887f"/>
+  <path d="M150 355 Q400 390 650 355 Q400 325 150 355 Z" fill="#8d6e63"/>
+  <path d="M210 385 Q400 418 590 385" fill="none" stroke="#6d4c41" stroke-width="5" opacity="0.45"/>
+  <path d="M255 245 C295 190, 390 215, 385 295 C380 355, 305 375, 255 340 C220 315, 225 280, 255 245 Z" fill="url(#mango1)"/>
+  <path d="M405 230 C460 185, 555 225, 540 305 C525 365, 445 375, 405 335 C375 305, 375 255, 405 230 Z" fill="url(#mango2)"/>
+  <path d="M325 275 C375 225, 465 255, 455 335 C445 390, 365 405, 320 365 C290 335, 295 305, 325 275 Z" fill="url(#mango1)"/>
+  <path d="M385 230 C355 170, 285 175, 255 205 C295 220, 345 225, 385 230 Z" fill="#2e7d32"/>
+  <path d="M400 225 C430 165, 505 160, 540 190 C495 215, 445 222, 400 225 Z" fill="#388e3c"/>
+  <ellipse cx="355" cy="300" rx="22" ry="12" transform="rotate(-25 355 300)" fill="#fff8e1" opacity="0.4"/>
+  <ellipse cx="475" cy="260" rx="18" ry="10" transform="rotate(-20 475 260)" fill="#fff8e1" opacity="0.35"/>
+</svg>

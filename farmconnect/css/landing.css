@@ -1,0 +1,268 @@
+/* ==========================================================================
+   FarmConnect Landing Page (Natural Green Agricultural Theme)
+   ========================================================================== */
+.fc-landing-nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--fc-border);
+}
+
+.fc-landing-nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 70px;
+  flex-wrap: wrap;
+  padding: 10px 0;
+}
+
+.fc-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: var(--fc-green-900);
+}
+
+.fc-brand img {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+}
+
+.fc-brand-title {
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+.fc-brand-sub {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--fc-green-700);
+}
+
+.fc-landing-links {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.fc-landing-links a {
+  color: #2f4034;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.fc-landing-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* Hero Section */
+.fc-hero {
+  position: relative;
+  background: linear-gradient(125deg, #0f3a15 0%, #1b5e20 52%, #2e7d32 100%);
+  color: #ffffff;
+  overflow: hidden;
+  padding: 56px 0 64px;
+}
+
+.fc-hero-bg {
+  position: absolute;
+  inset: 0;
+  opacity: 0.24;
+  background-image: url('../assets/images/hero-farm.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+body.low-bandwidth .fc-hero-bg {
+  display: none;
+}
+
+.fc-hero-grid {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 32px;
+  align-items: center;
+}
+
+.fc-hero-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  background: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.fc-hero h1 {
+  margin: 0 0 14px;
+  font-size: clamp(1.9rem, 3.6vw, 2.9rem);
+  line-height: 1.14;
+  letter-spacing: -0.02em;
+}
+
+.fc-hero p {
+  margin: 0 0 20px;
+  font-size: 1.04rem;
+  color: #e4f4e6;
+  max-width: 600px;
+}
+
+.fc-chain-banner {
+  background: rgba(10, 38, 14, 0.65);
+  border: 1px solid rgba(165, 214, 167, 0.35);
+  border-radius: var(--fc-radius);
+  padding: 12px 16px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #fde68a;
+  margin-bottom: 24px;
+}
+
+.fc-hero-media {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: var(--fc-radius-lg);
+  padding: 10px;
+}
+
+/* Role Split Cards */
+.fc-role-section {
+  padding: 48px 0 28px;
+}
+
+.fc-role-card {
+  background: #ffffff;
+  border-radius: var(--fc-radius-lg);
+  padding: 26px;
+  border: 1px solid var(--fc-border);
+  box-shadow: var(--fc-shadow-sm);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.fc-role-card-farmer {
+  border-top: 5px solid var(--fc-green-700);
+}
+
+.fc-role-card-customer {
+  border-top: 5px solid #ea580c;
+}
+
+.fc-role-card h2 {
+  margin: 0 0 8px;
+  font-size: 1.35rem;
+}
+
+.fc-role-card p {
+  margin: 0;
+  color: var(--fc-muted);
+}
+
+.fc-role-btns {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* Landing Info Sections */
+.fc-section {
+  padding: 44px 0;
+}
+
+.fc-section-alt {
+  background: #ffffff;
+  border-top: 1px solid var(--fc-border);
+  border-bottom: 1px solid var(--fc-border);
+}
+
+.fc-section-head {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 30px;
+}
+
+.fc-section-head h2 {
+  margin: 0 0 8px;
+  font-size: 1.7rem;
+  color: var(--fc-green-900);
+}
+
+.fc-section-head p {
+  margin: 0;
+  color: var(--fc-muted);
+}
+
+.fc-step-num {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: var(--fc-green-100);
+  color: var(--fc-green-800);
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.fc-sdg-box {
+  background: linear-gradient(135deg, #1b5e20, #33691e);
+  color: #ffffff;
+  border-radius: var(--fc-radius-lg);
+  padding: 32px;
+}
+
+.fc-sdg-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 22px;
+}
+
+.fc-sdg-stat {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: var(--fc-radius);
+  padding: 16px;
+}
+
+.fc-sdg-stat strong {
+  display: block;
+  font-size: 1.45rem;
+  color: #fde68a;
+}
+
+.fc-landing-footer {
+  background: #132a17;
+  color: #cbe2ce;
+  padding: 28px 0;
+  font-size: 0.86rem;
+}
+
+@media (max-width: 900px) {
+  .fc-hero-grid {
+    grid-template-columns: 1fr;
+  }
+  .fc-sdg-stats {
+    grid-template-columns: 1fr;
+  }
+}

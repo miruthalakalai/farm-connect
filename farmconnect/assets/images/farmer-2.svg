@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Woman Farmer Portrait">
+  <defs>
+    <linearGradient id="fbg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dcedc8"/>
+      <stop offset="100%" stop-color="#aed581"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="120" fill="url(#fbg2)"/>
+  <path d="M36 235 C46 172, 194 172, 204 235 Z" fill="#1b5e20"/>
+  <path d="M72 190 Q120 225 168 190" fill="none" stroke="#a5d6a7" stroke-width="8" stroke-linecap="round"/>
+  <rect x="104" y="138" width="32" height="34" rx="12" fill="#d79a61"/>
+  <path d="M74 108 C72 55, 168 55, 166 108 L170 148 L70 148 Z" fill="#263238"/>
+  <ellipse cx="120" cy="105" rx="38" ry="44" fill="#df9f66"/>
+  <path d="M84 95 C98 72, 142 72, 156 95 C140 82, 100 82, 84 95 Z" fill="#263238"/>
+  <circle cx="105" cy="104" r="4" fill="#212121"/>
+  <circle cx="135" cy="104" r="4" fill="#212121"/>
+  <circle cx="120" cy="92" r="3" fill="#c62828"/>
+  <path d="M105 123 Q120 135 135 123" fill="none" stroke="#6d4c41" stroke-width="3.5" stroke-linecap="round"/>
+</svg>

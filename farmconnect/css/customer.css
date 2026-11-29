@@ -1,0 +1,179 @@
+/* ==========================================================================
+   Customer Dashboard Theme (Modern Clean Marketplace)
+   ========================================================================== */
+.fc-customer-shell {
+  min-height: 100vh;
+  background: #f8fafc;
+  display: flex;
+  flex-direction: column;
+}
+
+.fc-customer-header {
+  position: sticky;
+  top: 0;
+  z-index: 120;
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+}
+
+.fc-customer-header-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 10px 20px;
+  flex-wrap: wrap;
+}
+
+.fc-customer-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #0f172a;
+  font-weight: 800;
+  font-size: 1.1rem;
+}
+
+.fc-customer-brand img {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+}
+
+.fc-customer-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.fc-customer-controls .fc-lang-select {
+  width: auto;
+  padding: 6px 10px;
+  font-size: 0.82rem;
+}
+
+.fc-customer-nav {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0 16px 10px;
+  overflow-x: auto;
+  background: #f8fafc;
+  border-top: 1px solid #f1f5f9;
+}
+
+.fc-customer-nav-btn {
+  border: none;
+  background: transparent;
+  color: #475569;
+  font-family: inherit;
+  font-size: 0.86rem;
+  font-weight: 600;
+  padding: 8px 13px;
+  border-radius: 8px;
+  cursor: pointer;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.fc-customer-nav-btn:hover {
+  background: #e2e8f0;
+  color: #0f172a;
+}
+
+.fc-customer-nav-btn.active {
+  background: #047857;
+  color: #ffffff;
+}
+
+.fc-customer-main {
+  flex: 1;
+  padding: 24px 0 48px;
+}
+
+.fc-mkt-banner {
+  background: linear-gradient(125deg, #064e3b 0%, #047857 60%, #10b981 100%);
+  color: #ffffff;
+  border-radius: var(--fc-radius-lg);
+  padding: 26px 28px;
+  margin-bottom: 24px;
+}
+
+.fc-product-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: var(--fc-radius);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.14s ease, box-shadow 0.14s ease;
+}
+
+.fc-product-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+}
+
+.fc-product-card-body {
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+.fc-product-price {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: #047857;
+}
+
+/* 7-Step Order Tracking Timeline */
+.fc-timeline {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 8px;
+  margin: 18px 0;
+}
+
+.fc-timeline-step {
+  background: #f1f5f9;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 10px 8px;
+  text-align: center;
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: #64748b;
+}
+
+.fc-timeline-step.done {
+  background: #ecfdf5;
+  border-color: #6ee7b7;
+  color: #065f46;
+}
+
+.fc-timeline-step.current {
+  background: #047857;
+  border-color: #047857;
+  color: #ffffff;
+}
+
+.fc-avatar-circle {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  overflow: hidden;
+  flex-shrink: 0;
+  border: 2px solid #cbd5e1;
+}
+
+@media (max-width: 900px) {
+  .fc-timeline {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
